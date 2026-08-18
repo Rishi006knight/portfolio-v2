@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Meta Tags -->
+  <title>Rishi // Full-Stack Developer & AI Systems Engineer</title>
+  <meta name="description" content="Portfolio of Rishi — Full-Stack Developer, AI/ML Integrator, and Geospatial Systems Engineer based in Chennai, India. Explore 14 production & experimental repositories with 3D holograms and live demos.">
+  <meta name="keywords" content="Rishi, Full Stack Developer, React, TypeScript, Spring Boot, FastAPI, Gemini AI, Three.js, Portfolio, Chennai">
+  <meta name="author" content="Rishi">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Rishi // Full-Stack Developer & AI Systems Engineer">
+  <meta property="og:description" content="Classified Mainframe & Hologram Developer Portfolio. 14 repositories, live demos, interactive CLI terminal, and AI/ML systems.">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="styles/skills.css">
+  <link rel="stylesheet" href="styles/terminal.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+
+  <!-- Subtle CRT Scanlines & Screen Vignette Overlay -->
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="crt-vignette" aria-hidden="true"></div>
+
+  <!-- MAINFRAME HUD HEADER -->
+  <header class="mainframe-header">
+    <div class="container header-inner">
+      
+      <!-- Operator Logo / Brand -->
+      <a href="#hero" class="logo-block" aria-label="Rishi Portfolio Mainframe Home">
+        <div class="logo-pixel-avatar">R87</div>
+        <div class="logo-info">
+          <span class="logo-title">RISHI<span class="text-cyan">_OS</span></span>
+          <span class="logo-subtitle">
+            <span class="status-dot"></span>
+            SYS_ONLINE // v2.87
+          </span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link active"><span class="prefix">&gt;</span> 01_HERO</a></li>
+          <li><a href="#projects" class="nav-link"><span class="prefix">&gt;</span> 02_PROJECTS</a></li>
+          <li><a href="#skills" class="nav-link"><span class="prefix">&gt;</span> 03_TECH_TREE</a></li>
+          <li><a href="#terminal" class="nav-link"><span class="prefix">&gt;</span> 04_TERMINAL</a></li>
+          <li><a href="#contact" class="nav-link"><span class="prefix">&gt;</span> 05_TRANSMISSION</a></li>
+        </ul>
+      </nav>
+
+      <!-- System Telemetry & Quick Action -->
+      <div class="header-actions">
+        <div class="sys-telemetry">
+          <span class="text-muted">LOC:</span>
+          <span style="color: var(--text-primary);">CHN_IN</span>
+          <span class="text-muted">|</span>
+          <span id="sys-clock" class="sys-clock">00:00:00 UTC</span>
+        </div>
+
+        <a href="#terminal" class="btn-terminal-toggle" aria-label="Jump to CLI Terminal">
+          <span>&gt;_</span> CLI
+        </a>
+
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle mobile menu">
+          [MENU]
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main>
+
+    <!-- ==========================================
+         HERO SECTION: HOLOGRAPHIC MAINFRAME
+         ========================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        
+        <!-- Left Content Column -->
+        <div class="hero-content">
+          
+          <div class="hero-meta-bar">
+            <span class="pixel-badge">OPERATOR: RISHI</span>
+            <span class="pixel-badge green">161 COMMITS</span>
+            <span class="pixel-badge amber">14 REPOSITORIES</span>
+          </div>
+
+          <div class="hero-title-wrap">
+            <h1 class="hero-title">RISHI</h1>
+            <div class="hero-title-pixel-sub">// CLASSIFIED MAINFRAME ARCHITECT</div>
+          </div>
+
+          <!-- Dynamic Typing Tagline -->
+          <div class="hero-tagline-container">
+            <span class="tagline-prompt">&gt;</span>
+            <span class="tagline-text" id="typewriter-text">Full-Stack Developer & Tech Enthusiast</span>
+            <span class="tagline-cursor"></span>
+          </div>
+
+          <p class="hero-description">
+            Architecting high-concurrency web platforms, distributed backends, and AI/ML integrations. Blending robust engineering with interactive 3D graphics and geospatial telemetry.
+          </p>
+
+          <!-- Core Metric Badges Strip -->
+          <div class="hero-stats-grid">
+            <div class="stat-card">
+              <span class="stat-number">14<span class="accent">repos</span></span>
+              <span class="stat-label">Active Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">07<span class="accent">flagships</span></span>
+              <span class="stat-label">Tier 1 Deployments</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">161<span class="accent">+</span></span>
+              <span class="stat-label">GitHub Commits</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">100<span class="accent">%</span></span>
+              <span class="stat-label">System Uptime</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>▶</span> EXPLORE FLAGSHIPS
+            </a>
+            <a href="#terminal" class="btn btn-secondary">
+              <span>&gt;_</span> OPEN TERMINAL
+            </a>
+            <a href="#contact" class="btn btn-magenta">
+              <span>📡</span> TRANSMIT MESSAGE
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Column: 3D Holographic Wireframe Radar Canvas -->
+        <div class="hero-visual">
+          <div class="hologram-stage">
+            <div class="hologram-corner tl"></div>
+            <div class="hologram-corner tr"></div>
+            <div class="hologram-corner bl"></div>
+            <div class="hologram-corner br"></div>
+            
+            <canvas id="hologram-canvas" class="hologram-canvas"></canvas>
+            <div class="hologram-projector-ring"></div>
+
+            <div class="hologram-telemetry-hud">
+              <span style="color: var(--neon-green);">● RADAR: ACTIVE</span>
+              <span style="color: var(--text-muted);">|</span>
+              <span>ORBIT: 60 FPS</span>
+              <span style="color: var(--text-muted);">|</span>
+              <span style="color: var(--neon-cyan);">13.08°N 80.27°E</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS SECTION: 3D HOLOGRAPHIC FOIL CARDS
+         ========================================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">CLASSIFIED DEPLOYMENT REPOSITORIES</span>
+          <h2 class="section-title">Hologram Project Catalog</h2>
+          <p class="section-subtitle">
+            Explore 14 compiled repositories spanning enterprise railway platforms, heavy logistics routing, maritime radar monitors, 3D WebGL simulations, and deep learning vision systems.
+          </p>
+        </div>
+
+        <!-- Filter Category Tabs -->
+        <div class="projects-filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all" role="tab">
+            ALL PROJECTS <span class="count">[14]</span>
+          </button>
+          <button class="filter-btn" data-filter="tier1" role="tab">
+            TIER 1 (FLAGSHIPS) <span class="count">[7]</span>
+          </button>
+          <button class="filter-btn" data-filter="tier2" role="tab">
+            TIER 2 (SYSTEMS) <span class="count">[3]</span>
+          </button>
+          <button class="filter-btn" data-filter="tier3" role="tab">
+            TIER 3 (LABS) <span class="count">[4]</span>
+          </button>
+          <button class="filter-btn" data-filter="ai-ml" role="tab">
+            AI & ML <span class="count">[6]</span>
+          </button>
+          <button class="filter-btn" data-filter="fullstack" role="tab">
+            FULL-STACK <span class="count">[5]</span>
+          </button>
+        </div>
+
+        <!-- Projects Dynamic 3D Hologram Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Rendered dynamically by projects-data.js & main.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SKILLS SECTION: CYBERNETIC TECH TREE
+         ========================================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">ENGINEERING MATRIX & COMPETENCIES</span>
+          <h2 class="section-title">Cybernetic Tech Tree</h2>
+          <p class="section-subtitle">
+            Modular full-stack proficiency, distributed system architectures, machine learning workflows, and cloud-native infrastructure with calibrated 8-bit power ratings.
+          </p>
+        </div>
+
+        <!-- Tech Tree Clusters -->
+        <div class="tech-tree-grid" id="tech-tree-grid">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TERMINAL SECTION: INTERACTIVE UNIX/CLI
+         ========================================== -->
+    <section class="terminal-section" id="terminal">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">DIRECT SYSTEM INTERFACE</span>
+          <h2 class="section-title">Interactive Mainframe Shell</h2>
+          <p class="section-subtitle">
+            Execute direct terminal queries to inspect repositories, background telemetry, technical skills, or trigger easter eggs.
+          </p>
+        </div>
+
+        <!-- Terminal Window Component -->
+        <div class="terminal-window" id="terminal-window">
+          
+          <div class="terminal-top-bar">
+            <div class="terminal-controls">
+              <span class="term-dot red"></span>
+              <span class="term-dot yellow"></span>
+              <span class="term-dot green"></span>
+            </div>
+            <div class="terminal-title">
+              <span>MAINFRAME // RISHI-BASH (x86_64)</span>
+            </div>
+            <div style="font-family: var(--font-pixel); font-size: 0.65rem; color: var(--neon-cyan);">
+              TTY_01
+            </div>
+          </div>
+
+          <!-- Quick Clickable Command Chips -->
+          <div class="terminal-chip-bar">
+            <span class="term-chip-label">COMMANDS:</span>
+            <button class="term-chip" data-cmd="help">help</button>
+            <button class="term-chip" data-cmd="projects">projects</button>
+            <button class="term-chip" data-cmd="skills">skills</button>
+            <button class="term-chip" data-cmd="bio">bio</button>
+            <button class="term-chip" data-cmd="contact">contact</button>
+            <button class="term-chip" data-cmd="resume">resume</button>
+            <button class="term-chip" data-cmd="matrix">matrix</button>
+            <button class="term-chip" data-cmd="clear">clear</button>
+          </div>
+
+          <!-- Terminal Output Body -->
+          <div class="terminal-body">
+            <div class="term-line">
+              <span style="color: var(--neon-cyan)">[SYSTEM INITIALIZED]</span> Rishi OS Mainframe v2.87 — Core Kernel Loaded.<br/>
+              Type <strong style="color: var(--neon-green)">help</strong> to view available commands or click the chips above.
+            </div>
+          </div>
+
+          <!-- Terminal Input Prompt -->
+          <div style="padding: 12px 24px; background: rgba(10, 14, 30, 0.95); border-top: 1px solid var(--border-dim);">
+            <div class="term-input-wrapper">
+              <span class="term-input-prompt">guest@rishi:~$</span>
+              <input type="text" class="term-input" placeholder="Type a command (e.g. projects, skills, bio)..." autocomplete="off" spellcheck="false">
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION: TRANSMISSION CHANNELS
+         ========================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">ESTABLISH SECURE LINK</span>
+          <h2 class="section-title">Encrypted Transmission Hub</h2>
+          <p class="section-subtitle">
+            Open for software engineering opportunities, enterprise collaborations, and technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Channels & Credentials -->
+          <div class="contact-card">
+            <div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 8px;">Direct Communication Nodes</h3>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">
+                Connect directly through primary engineering networks or transmit a message through the mainframe dispatch.
+              </p>
+            </div>
+
+            <div class="contact-channels">
+              <a href="https://github.com/Rishi006knight" target="_blank" rel="noopener noreferrer" class="channel-link">
+                <span class="channel-icon">🐙</span>
+                <div>
+                  <div class="channel-label">GITHUB NETWORK</div>
+                  <div class="channel-val">14 Repositories · 161 Contributions</div>
+                </div>
+              </a>
+
+              <a href="https://portfolio-five-theta-812q8o42et.vercel.app/" target="_blank" rel="noopener noreferrer" class="channel-link">
+                <span class="channel-icon">🌐</span>
+                <div>
+                  <div class="channel-label">LEGACY V1 SHOWCASE</div>
+                  <div class="channel-val">portfolio-five-theta-812q8o42et.vercel.app</div>
+                </div>
+              </a>
+
+              <div class="channel-link" style="cursor: default;">
+                <span class="channel-icon">📍</span>
+                <div>
+                  <div class="channel-label">OPERATOR BASE COORDINATES</div>
+                  <div class="channel-val">Chennai, India (13.0827° N, 80.2707° E)</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border-dim); display: flex; gap: 12px;">
+              <span class="pixel-badge green">AVAILABLE FOR HIRE</span>
+              <span class="pixel-badge">FULL-STACK / AI</span>
+            </div>
+          </div>
+
+          <!-- Transmission Message Box -->
+          <div class="contact-card">
+            <div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 8px;">Send Tactical Transmission</h3>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">
+                Fill out the message packet to initiate direct contact.
+              </p>
+            </div>
+
+            <form class="transmission-form" onsubmit="event.preventDefault(); alert('Transmission dispatched to Rishi! Thank you.');">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Sender Identifier</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="Your Name / Organization" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Return Frequency (Email)</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="your.email@domain.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Packet Content (Message)</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Discussing full-stack roles, consulting, or project collaborations..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>📡</span> DISPATCH TRANSMISSION
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODAL INSPECTOR FOR DEEP DIAGNOSTICS
+       ========================================== -->
+  <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span id="modal-project-icon" style="font-size: 1.6rem;">🚄</span>
+          <div>
+            <h3 id="modal-project-title" style="font-family: var(--font-heading); font-size: 1.2rem; color: #fff;">Project Title</h3>
+            <span id="modal-project-tier" class="pixel-badge">FLAGSHIP</span>
+          </div>
+        </div>
+
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">[CLOSE ✕]</button>
+      </div>
+
+      <div class="modal-body" id="modal-project-body">
+        <!-- Injected dynamically -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MAINFRAME FOOTER -->
+  <footer class="mainframe-footer">
+    <div class="container footer-inner">
+      <div class="footer-credits">
+        <strong>RISHI // PORTFOLIO V2</strong> — CLASSIFIED MAINFRAME & HOLOGRAPHIC SUITE © 2026.
+      </div>
+      <div class="footer-links">
+        <a href="#hero" class="footer-link">TOP ▲</a>
+        <a href="#projects" class="footer-link">PROJECTS</a>
+        <a href="#skills" class="footer-link">SKILLS</a>
+        <a href="#terminal" class="footer-link">TERMINAL</a>
+        <a href="#contact" class="footer-link">CONTACT</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/projects-data.js"></script>
+  <script src="js/hologram-card.js"></script>
+  <script src="js/hologram-sphere.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
